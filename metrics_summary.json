@@ -1,0 +1,29 @@
+{
+  "rows_total": 381109,
+  "feature_columns": [
+    "Gender",
+    "Age",
+    "Driving_License",
+    "Region_Code",
+    "Previously_Insured",
+    "Vehicle_Age",
+    "Vehicle_Damage",
+    "Annual_Premium",
+    "Policy_Sales_Channel",
+    "Vintage"
+  ],
+  "target": "Response",
+  "train_rows": 304887,
+  "test_rows": 76222,
+  "accuracy": 0.8774,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1_score": 0.0,
+  "roc_auc": 0.8225,
+  "confusion_matrix": {
+    "tn": 66880,
+    "fp": 0,
+    "fn": 9342,
+    "tp": 0
+  }
+}
